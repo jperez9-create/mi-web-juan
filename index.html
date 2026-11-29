@@ -1,39 +1,174 @@
 
 <!DOCTYPE html>
 <html lang="es">
-
 <head>
     <meta charset="UTF-8">
-    <title>Videojuegos y su evolución</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GameZone - Videojuegos</title>
 
     <style>
         body {
-            background-color: #151515;
-            color: white;
-            font-family: Arial;
-            text-align: center;
             margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #101522;
+            color: white;
         }
 
         header {
-            background-color: #5424a8;
-            padding: 25px;
+            background-color: #080d18;
+            padding: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        header h1 {
+            color: #38a5ff;
+        }
+
+        nav {
+            background-color: #1b263b;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+        }
+
+        nav a:hover {
+            color: #38a5ff;
+        }
+
+        .portada {
+            background: linear-gradient(120deg, #14213d, #273b70);
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .portada h2 {
+            font-size: 35px;
+            color: #38a5ff;
+        }
+
+        .portada img {
+            width: 350px;
+            max-width: 90%;
+            border-radius: 12px;
+            margin-top: 20px;
+        }
+
+        .boton {
+            background-color: #1685e8;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        .boton:hover {
+            background-color: #0759a8;
         }
 
         section {
-            background-color: #292929;
-            margin: 25px;
-            padding: 20px;
+            padding: 25px;
+            margin: 20px;
+            background-color: #1b263b;
             border-radius: 10px;
         }
 
         h2 {
-            color: #b78aff;
+            color: #38a5ff;
+        }
+
+        .historia {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .historia img {
+            width: 350px;
+            max-width: 100%;
+            border-radius: 10px;
+        }
+
+        .avances {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 15px;
+        }
+
+        .avance {
+            background-color: #263750;
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        .juegos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .juego {
+            background-color: #263750;
+            border-radius: 10px;
+            overflow: hidden;
+            padding-bottom: 15px;
+        }
+
+        .juego img {
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+        }
+
+        .juego h3, .juego p {
+            margin: 12px;
+        }
+
+        .informacion {
+            display: none;
+            color: #b9d9ff;
+        }
+
+        #buscador {
+            padding: 12px;
+            width: 90%;
+            max-width: 400px;
+            border-radius: 6px;
+            border: none;
+            margin-bottom: 20px;
         }
 
         footer {
-            background-color: #5424a8;
-            padding: 15px;
+            background-color: #080d18;
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                justify-content: center;
+            }
+
+            nav a {
+                display: inline-block;
+                margin: 7px;
+            }
+
+            .portada h2 {
+                font-size: 27px;
+            }
         }
     </style>
 </head>
@@ -41,46 +176,338 @@
 <body>
 
     <header>
-        <h1>🎮 Videojuegos y su evolución</h1>
-        <p>La historia y los avances de los videojuegos</p>
+        <h1>🎮 GameZone</h1>
+        <p>El mundo de los videojuegos</p>
     </header>
 
-    <section>
-        <h2>Historia de los videojuegos</h2>
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#historia">Historia</a>
+        <a href="#avances">Avances</a>
+        <a href="#juegos">Videojuegos</a>
+        <a href="#conclusion">Conclusión</a>
+    </nav>
+
+    <!-- PORTADA -->
+
+    <div class="portada" id="inicio">
+
+        <h2>Los videojuegos y su evolución</h2>
+
         <p>
-            Los videojuegos comenzaron siendo muy sencillos.
-            Con el paso de los años fueron mejorando sus gráficos,
-            sonidos y formas de jugar.
+            Desde los primeros juegos hasta las grandes aventuras
+            que conocemos actualmente.
         </p>
+
+        <img src="control.jpg" alt="Control de videojuegos">
+
+        <br>
+
+        <a href="#juegos">
+            <button class="boton">Explorar videojuegos</button>
+        </a>
+
+    </div>
+
+    <!-- HISTORIA -->
+
+    <section id="historia">
+
+        <h2>📚 Historia de los videojuegos</h2>
+
+        <div class="historia">
+
+            <div>
+                <p>
+                    Los videojuegos han cambiado mucho con el paso
+                    de los años. Uno de los primeros juegos electrónicos
+                    conocidos fue Tennis for Two, creado en 1958.
+                    Después aparecieron juegos como Pong y Pac-Man,
+                    que fueron muy importantes para esta industria.
+                </p>
+
+                <p>
+                    Con el tiempo llegaron nuevas consolas, mejores
+                    gráficos y videojuegos en tres dimensiones.
+                    Actualmente podemos explorar grandes mundos,
+                    jugar con otras personas y disfrutar historias
+                    mucho más completas.
+                </p>
+            </div>
+
+            <img src="pacman.jpg" alt="Pac-Man, videojuego clásico">
+
+        </div>
+
     </section>
 
-    <section>
-        <h2>Avances tecnológicos</h2>
+    <!-- AVANCES -->
 
-        <h3>Gráficos</h3>
-        <p>Ahora los videojuegos tienen imágenes mucho más realistas.</p>
+    <section id="avances">
 
-        <h3>Inteligencia artificial</h3>
-        <p>Los personajes pueden reaccionar a las acciones del jugador.</p>
+        <h2>🚀 Avances tecnológicos</h2>
 
-        <h3>Realidad virtual</h3>
-        <p>Permite experimentar mundos virtuales.</p>
+        <p>
+            La tecnología ha permitido que los videojuegos mejoren
+            en diferentes aspectos.
+        </p>
 
-        <h3>Juegos en línea</h3>
-        <p>Podemos jugar con personas de todo el mundo.</p>
+        <div class="avances">
+
+            <div class="avance">
+                <h3>🖥️ Mejores gráficos</h3>
+                <p>
+                    Los videojuegos han pasado de imágenes sencillas
+                    a escenarios con muchos detalles y movimientos
+                    más realistas.
+                </p>
+            </div>
+
+            <div class="avance">
+                <h3>🌐 Juegos en línea</h3>
+                <p>
+                    Ahora podemos jugar con amigos y personas
+                    de diferentes lugares del mundo.
+                </p>
+            </div>
+
+            <div class="avance">
+                <h3>🥽 Realidad virtual</h3>
+                <p>
+                    Permite experimentar videojuegos desde una
+                    perspectiva diferente utilizando dispositivos
+                    especiales.
+                </p>
+            </div>
+
+            <div class="avance">
+                <h3>🤖 Inteligencia artificial</h3>
+                <p>
+                    Mejora el comportamiento de los personajes
+                    y permite crear experiencias más interesantes.
+                </p>
+            </div>
+
+        </div>
+
     </section>
 
-    <section>
-        <h2>El futuro de los videojuegos</h2>
+    <!-- VIDEOJUEGOS -->
+
+    <section id="juegos">
+
+        <h2>🏆 Algunos videojuegos conocidos</h2>
+
         <p>
-            En el futuro tendremos nuevas tecnologías,
-            mejores gráficos y experiencias más realistas.
+            Estos son algunos videojuegos que han destacado
+            por su historia, jugabilidad y popularidad.
         </p>
+
+        <input
+            type="text"
+            id="buscador"
+            placeholder="Buscar un videojuego..."
+            onkeyup="buscarJuego()"
+        >
+
+        <div class="juegos">
+
+            <!-- GTA V -->
+
+            <div class="juego">
+
+                <img src="gta.jpg" alt="Grand Theft Auto V">
+
+                <h3>GTA V</h3>
+
+                <p>
+                    Un videojuego de mundo abierto donde podemos
+                    explorar una ciudad, conducir vehículos
+                    y realizar diferentes misiones.
+                </p>
+
+                <button class="boton" onclick="mostrarInfo('gta')">
+                    Saber más
+                </button>
+
+                <p class="informacion" id="gta">
+                    Fue lanzado en 2013. Su historia sigue a tres
+                    protagonistas y permite explorar Los Santos.
+                    También cuenta con un modo multijugador
+                    llamado GTA Online.
+                </p>
+
+            </div>
+
+            <!-- MINECRAFT -->
+
+            <div class="juego">
+
+                <img src="minecraft.jpg" alt="Minecraft">
+
+                <h3>Minecraft</h3>
+
+                <p>
+                    Un videojuego donde podemos construir,
+                    explorar y sobrevivir utilizando bloques.
+                </p>
+
+                <button class="boton" onclick="mostrarInfo('minecraft')">
+                    Saber más
+                </button>
+
+                <p class="informacion" id="minecraft">
+                    Fue lanzado oficialmente en 2011. Tiene un modo
+                    de supervivencia y otro creativo donde podemos
+                    construir casas, ciudades y muchas cosas más.
+                </p>
+
+            </div>
+
+            <!-- RESIDENT EVIL -->
+
+            <div class="juego">
+
+                <img src="resident.jpg" alt="Resident Evil">
+
+                <h3>Resident Evil</h3>
+
+                <p>
+                    Una saga de terror y supervivencia con zombis,
+                    criaturas y muchos misterios.
+                </p>
+
+                <button class="boton" onclick="mostrarInfo('resident')">
+                    Saber más
+                </button>
+
+                <p class="informacion" id="resident">
+                    El primer juego apareció en 1996. La saga es
+                    conocida por sus historias de terror, acertijos,
+                    exploración y combates contra criaturas.
+                </p>
+
+            </div>
+
+            <!-- FIFA -->
+
+            <div class="juego">
+
+                <img src="fifa.jpg" alt="EA SPORTS FC">
+
+                <h3>FIFA / EA SPORTS FC</h3>
+
+                <p>
+                    Videojuegos de fútbol donde podemos crear equipos,
+                    jugar partidos y participar en torneos.
+                </p>
+
+                <button class="boton" onclick="mostrarInfo('fifa')">
+                    Saber más
+                </button>
+
+                <p class="informacion" id="fifa">
+                    La saga FIFA comenzó en 1993. Desde 2023,
+                    continúa bajo el nombre EA SPORTS FC,
+                    con mejoras en gráficos y jugabilidad.
+                </p>
+
+            </div>
+
+        </div>
+
+        <p id="sinResultados" style="display:none;">
+            No se encontraron videojuegos con ese nombre.
+        </p>
+
+    </section>
+
+    <!-- CONCLUSION -->
+
+    <section id="conclusion">
+
+        <h2>💡 Conclusión</h2>
+
+        <p>
+            Los videojuegos han tenido una gran evolución gracias
+            a los avances tecnológicos. Actualmente no solamente
+            sirven como entretenimiento, también permiten aprender,
+            compartir con otras personas y desarrollar habilidades.
+        </p>
+
+        <p>
+            En el futuro seguramente veremos videojuegos con mejores
+            gráficos, inteligencia artificial más avanzada y nuevas
+            formas de interactuar con los mundos virtuales.
+        </p>
+
     </section>
 
     <footer>
-        <p>Proyecto de Tecnología en Desarrollo de Software - 2026</p>
+
+        <p>🎮 GameZone - Videojuegos y tecnología</p>
+
+        <p>
+            Proyecto realizado por un estudiante de
+            Desarrollo de Software - 2026
+        </p>
+
     </footer>
+
+    <!-- FUNCIONES INTERACTIVAS -->
+
+    <script>
+
+        function mostrarInfo(id) {
+
+            let informacion = document.getElementById(id);
+
+            if (informacion.style.display == "block") {
+
+                informacion.style.display = "none";
+
+            } else {
+
+                informacion.style.display = "block";
+
+            }
+
+        }
+
+        function buscarJuego() {
+
+            let texto = document.getElementById("buscador")
+                .value.toLowerCase();
+
+            let juegos = document.getElementsByClassName("juego");
+
+            let encontrados = 0;
+
+            for (let i = 0; i < juegos.length; i++) {
+
+                let nombre = juegos[i]
+                    .getElementsByTagName("h3")[0]
+                    .innerText.toLowerCase();
+
+                if (nombre.includes(texto)) {
+
+                    juegos[i].style.display = "block";
+                    encontrados++;
+
+                } else {
+
+                    juegos[i].style.display = "none";
+
+                }
+
+            }
+
+            document.getElementById("sinResultados").style.display =
+                encontrados == 0 ? "block" : "none";
+
+        }
+
+    </script>
 
 </body>
 </html>
